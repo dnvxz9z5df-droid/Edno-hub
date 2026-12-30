@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Confidentialité – EDN Hub</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:auto;padding:24px 16px;line-height:1.55;color:#1a1d2e;background:#f5f6fa}h1{font-size:1.4rem}h2{font-size:1.05rem;margin-top:28px}a{color:#2d6be4}</style></head><body>
+<h1>Politique de confidentialité – EDN Hub</h1>
+<p>Mise à jour : 30 décembre 2026. Éditeur et contact : <b>Aussedat L.</b>, <a href="mailto:aussedatl48@gmail.com">aussedatl48@gmail.com</a>.</p>
+
+<h2>En bref</h2>
+<p>Pas de publicité, pas d'outil de mesure d'audience, pas de vente de données. Tes données restent sur ton appareil, sauf si tu utilises la sauvegarde ou le chat.</p>
+
+<h2>Sur ton appareil</h2>
+<p>Fiches, QCM, planning, rythme de vie (dont le sommeil), contacts, prénom et historique du chat (100 messages par discussion) sont enregistrés dans le navigateur. Effacer les données du navigateur les supprime.</p>
+
+<h2>Sauvegardes</h2>
+<p><b>Fichier</b> : tu choisis où l'envoyer. <b>Google Drive</b> (facultatif) : la sauvegarde va dans un dossier caché réservé à l'application, dans ton propre Drive (autorisation <code>drive.appdata</code>). L'application n'a pas accès à tes autres fichiers, et l'éditeur n'a pas accès à ta sauvegarde. Les informations reçues de Google servent uniquement à cette sauvegarde, dans le respect des <a href="https://developers.google.com/terms/api-services-user-data-policy">règles Google sur les données utilisateur</a>, y compris l'usage limité.</p>
+<p>La sauvegarde peut contenir tes messages et la clé qui permet de lire les messages différés : ne la partage pas.</p>
+
+<h2>Chat et appels</h2>
+<ul>
+<li>La liaison est directe entre appareils. Le serveur public PeerJS sert à les mettre en relation : il voit ton code et ton adresse IP. Ton correspondant peut aussi voir ton adresse IP.</li>
+<li>Si la liaison directe est impossible, un serveur relais peut transmettre les flux chiffrés.</li>
+<li>En groupe, l'appareil du créateur relaie les messages et les documents aux membres.</li>
+<li>Les appels audio et vidéo ne sont pas enregistrés par l'application.</li>
+</ul>
+
+<h2>Messages différés (Firebase, Google)</h2>
+<p>Quand un correspondant est hors ligne, le texte est chiffré sur ton appareil puis déposé sur Firebase. Sont aussi enregistrés : un identifiant anonyme, les codes de l'expéditeur et du destinataire, une clé publique et la date.</p>
+<p>Le message est effacé à sa réception. Un message non reçu après 30 jours n'est plus affiché ; il est effacé quand l'application de l'expéditeur ou du destinataire s'ouvre ensuite, et peut rester chiffré sur le serveur jusque-là. L'identifiant et la clé publique sont conservés jusqu'à demande de suppression.</p>
+
+<h2>Services techniques</h2>
+<p>L'application est hébergée par GitHub Pages et charge des éléments depuis Google Fonts, cdnjs et jsDelivr. Ces services reçoivent ton adresse IP. Les liens vers des sites externes suivent leurs propres règles.</p>
+
+<h2>Données de patients</h2>
+<p>N'enregistre et n'envoie aucune donnée permettant d'identifier un patient.</p>
+
+<h2>Tes droits</h2>
+<p>Tu peux effacer les données de ton appareil et retirer l'accès Google depuis <a href="https://myaccount.google.com/permissions">ton compte Google</a>. Pour accéder aux données conservées sur Firebase ou les faire supprimer, écris au contact ci-dessus avec ton code personnel. Tu peux aussi saisir la <a href="https://www.cnil.fr">CNIL</a>.</p>
+</body></html>
